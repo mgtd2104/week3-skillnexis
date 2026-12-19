@@ -1,0 +1,6 @@
+pypdf
+numpy
+scikit-learn
+requests
+reportlab
+sentence-transformers
